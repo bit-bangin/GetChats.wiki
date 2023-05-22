@@ -15,7 +15,7 @@ _The program should_:
 
 ## **Security Requirements:**
 1. With regard to API authentication, credentials should be stored securely.
-2. User input should be validated and sanitize to prevent SQL injection attacks.
+2. User input should be validated and sanitized to prevent SQL injection attacks.
 
 ## **Testing Requirements:**
 1. **Unit tests** -- verify that each function performs as expected.
